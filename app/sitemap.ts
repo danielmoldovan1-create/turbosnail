@@ -53,6 +53,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     },
     {
+      url: 'https://turbosnail.ro/consultanta-ai-bucuresti',
+      lastModified: '2026-11-29',
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: 'https://turbosnail.ro/en',
       lastModified: '2026-11-09',
       changeFrequency: 'monthly',
