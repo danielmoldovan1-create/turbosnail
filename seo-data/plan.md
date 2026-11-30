@@ -84,6 +84,9 @@ Reguli:
 | vizibilitate AI | /blog/vizibilitate-ai (din 12 nov.) | „vizibilitatea în AI” |
 | SEO bazat pe AI (serviciu) | /servicii/seo-ai | „SEO bazat pe AI” |
 | automatizare procese contabile | /blog/automatizare-procese-contabile (din 17 nov.) | „automatizarea proceselor contabile” |
+| integrare procese interne | /blog/integrare-procese-interne (din 28 nov.) | „integrarea proceselor interne” |
+| consultanță AI București | /consultanta-ai-bucuresti (din 29 nov.) | „consultanță AI în București” |
+| automatizarea forței de vânzări | /blog/automatizarea-fortei-de-vanzari (programat pe 1 dec.) | „automatizarea forței de vânzări” |
 | agenție AI | / (title din 20 nov.) | linkurile spre homepage rămân cu ancora exactă „automatizări AI” (CLAUDE.md) |
 | AI automation agency (în engleză) | /en (din 9 nov.) | „AI automation agency”, doar din paginile în engleză |
 | AI automation services (în engleză) | /en/ai-automation-services (din 9 nov.) | „AI automation services”, doar din paginile în engleză |
@@ -136,8 +139,16 @@ Situația pe 26 octombrie: 8 din 18 articole nu primeau niciun link din textul a
 - 26 nov. (joi): pagina nouă despre automatizarea e-Factura și SPV, după verificarea cererii.
 - 27 nov. (vineri): comasarea ghidului de procese business, cu redirect 301; teste de title și meta.
 
+## Săptămâna 30 noiembrie - 4 decembrie
+- 28-29 nov. (weekend): articolul „Integrare procese interne” și pagina „Consultanță AI București”, fiecare cu linkurile ei din pagini înrudite.
+- 30 nov. (luni): raportul săptămânal. Încă 2 pagini fără afișări (procese firme 116 → 0, procese contabile 20 → 1), după ce este IA și chatbot; tehnic toate 4 sunt în regulă (200, index, canonical propriu). Query-ul „automatizare procese firme” apare tot pe poziția 9,4, deci Google arată altă pagină de-a noastră. Cerut lui Daniel: Inspectare URL pe cele 4 pagini.
+- 1 dec. (marți): articolul „Automatizarea forței de vânzări” (programat).
+- 2 dec. (miercuri): revenire la title-ul și meta de dinainte de 18 nov. pe automatizare documente; GEO pe /en/ai-consulting-romania (programat).
+- 3 dec. (joi): fără pagină nouă (nicio căutare comercială cu cerere și fără pagină); reparația celor 4 pagini, după rezultatul inspecției.
+- 4 dec. (vineri): meta nouă pe întreabă inteligența artificială; butonul final spre /programare în 5 articole (programat).
+
 ## Repere (nu promisiuni)
-- 30 noiembrie: toate paginile au afișări în GSC și 5 query-uri sunt în top 10.
+- 30 noiembrie: toate paginile au afișări în GSC și 5 query-uri sunt în top 10. Rezultat (exportul din 30 nov.): 24 de query-uri în top 10, cele mai multe din familia „întreabă AI” (atins); cel puțin 5 pagini fără afișări (ratat).
 - 31 decembrie: peste 30 de clickuri pe lună.
 
 ## Evaluări fixe
@@ -147,6 +158,9 @@ Situația pe 26 octombrie: 8 din 18 articole nu primeau niciun link din textul a
 
 ## Ce îmi trimite Daniel (cu reminder de la Claude)
 - În fiecare luni: exportul GSC pe ultimele 7 zile, comparat cu perioada anterioară.
+- Trimis pe 30 nov.: exportul GSC pe 7 zile, cu comparație; captura Vercel pe Production (din 23 nov.: 30 de vizitatori, 76 de afișări de pagină, 7 din Google; 36% din SUA și China, probabil roboți); niciun formular completat din 23 nov.
+- De trimis (cerut pe 30 nov., reminder pe 1 dec.): Inspectare URL („Page indexing” și „Google-selected canonical”) pentru /blog/automatizare-procese-firme, /blog/automatizare-procese-contabile, /blog/ce-este-inteligenta-artificiala și /blog/chatbot-ai-pentru-site-romania.
+- Decis pe 30 nov. (Daniel: „Sunt de acord”): punctele 3-8 din raportul de luni (articolul despre automatizarea forței de vânzări, revenirea pe documente, GEO pe pagina în engleză, fără pagină nouă joi, meta pe întreabă AI, butoanele finale spre /programare).
 - Trimis pe 2 nov.: pagina pentru „ai pentru companii” (/servicii/consultanta-ai) și Inspectează URL pe cele 4 pagini (toate indexate).
 - Trimis pe 3 nov.: paginile pentru „automatizare documente” (în 3 luni: /blog/automatizare-date 43 de afișări, /blog/automatizare-documente 19) și cererea de indexare pentru /blog/ce-inseamna-crm și cele 3 articole cu linkuri spre el.
 - Trimis pe 5 nov.: exportul GSC 15 oct. - 4 nov., comparat cu 24 sep. - 14 oct.
