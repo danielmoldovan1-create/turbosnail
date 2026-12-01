@@ -165,7 +165,7 @@ export default function AutomatizareCrm() {
 
         <h2>De ce merită: unde se duce timpul vânzătorilor</h2>
         <p>
-          Raportul <a href={STATE_OF_SALES} target="_blank" rel="noopener noreferrer">State of Sales</a> al Salesforce, ediția a 7-a, făcut pe 4.050 de profesioniști din vânzări din 22 de țări, arată că vânzătorii petrec mai mult de jumătate din timp cu muncă ce nu e vânzare, cum sunt introducerea datelor și prospectarea. Salesforce vinde CRM-uri, deci are interes să arate problema. Întrebarea rămâne bună pentru orice firmă: câte ore pe săptămână copiază oamenii tăi date dintr-un loc în altul?
+          Raportul <a href={STATE_OF_SALES} target="_blank" rel="noopener noreferrer">State of Sales</a> al Salesforce, ediția a 7-a, făcut pe 4.050 de profesioniști din vânzări din 22 de țări, arată că vânzătorii petrec mai mult de jumătate din timp cu muncă ce nu e vânzare, cum sunt introducerea datelor și prospectarea. Salesforce vinde CRM-uri, deci are interes să arate problema. Întrebarea rămâne bună pentru orice firmă: câte ore pe săptămână copiază oamenii tăi date dintr-un loc în altul? La firmele cu agenți pe teren, multe dintre aceste ore se duc pe rescrierea comenzilor, despre care am scris în ghidul despre <Link href="/blog/automatizarea-fortei-de-vanzari">automatizarea forței de vânzări</Link>.
         </p>
         <p>
           Același raport spune că, la echipele care folosesc deja agenți AI, primele probleme cu datele sunt erorile manuale și datele duplicate. Contează pentru automatizare: o regulă care lucrează pe date greșite face greșelile mai repede.

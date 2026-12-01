@@ -260,7 +260,7 @@ export default function AgentAIPentruVanzariRomania() {
 
         <h2>Ce soft folosesc agenții de vânzări și unde intră AI-ul</h2>
         <p>
-          Un agent de vânzări, om sau AI, lucrează de obicei cu aceleași tipuri de soft: un CRM în care stau clienții, ofertele și etapele fiecărei oportunități; emailul și calendarul, unde se poartă discuțiile; și, la firmele cu agenți pe teren, o aplicație pe telefon din care se trimit comenzile și ofertele.
+          Un agent de vânzări, om sau AI, lucrează de obicei cu aceleași tipuri de soft: un CRM în care stau clienții, ofertele și etapele fiecărei oportunități; emailul și calendarul, unde se poartă discuțiile; și, la firmele cu agenți pe teren, o aplicație pe telefon din care se trimit comenzile și ofertele. Ce face o astfel de aplicație și ce automatizezi întâi am explicat în ghidul despre <Link href="/blog/automatizarea-fortei-de-vanzari">automatizarea forței de vânzări</Link>.
         </p>
         <p>
           Agentul AI nu înlocuiește aceste programe. Se pune peste ele, în una din trei variante:
