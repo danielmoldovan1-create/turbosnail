@@ -16,6 +16,13 @@ export const metadata: Metadata = {
 
 const ARTICLES = [
   {
+    slug: "automatizarea-fortei-de-vanzari",
+    title: "Automatizarea forței de vânzări: ce face un soft pentru agenții de teren și ce automatizezi întâi",
+    date: "1 decembrie 2026",
+    excerpt: "Comenzi de pe telefon direct în facturare, stocuri și prețuri la zi pe teren, istoricul clientului și rapoarte: ce automatizezi întâi, unde ajută AI-ul și ce rămâne la agent.",
+    tag: "Automatizare",
+  },
+  {
     slug: "integrare-procese-interne",
     title: "Integrare procese interne: cum faci ca datele să circule singure prin firmă",
     date: "28 noiembrie 2026",
