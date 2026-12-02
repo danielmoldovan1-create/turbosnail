@@ -6,6 +6,8 @@ const EN_URL = "https://turbosnail.ro/en/ai-consulting-romania";
 const RO_URL = "https://turbosnail.ro/servicii/consultanta-ai";
 const JONES_WALKER = "https://www.joneswalker.com/en/insights/blogs/ai-law-blog/yes-august-2-still-matters-the-eu-approved-a-high-risk-ai-delay-but-most-trans.html";
 const EMAIL = "hello@turbosnail.ro";
+const EUROSTAT_AI = "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251211-2";
+const EC_APPLY_AI = "https://ec.europa.eu/commission/presscorner/detail/en/ip_25_2299";
 
 export const metadata: Metadata = {
   title: "AI Consulting in Romania | TurboSnail",
@@ -152,6 +154,17 @@ export default function AiConsultingRomania() {
         <p>
           AI consulting answers one question: where in your company is this worth using, and where is it not? A good AI consultant starts with your processes, not with a tool. The work is to find the tasks your team repeats every week, estimate what they cost in hours and pick the ones where an automation pays off first.
         </p>
+        <p>
+          Most companies in Romania have not started yet. According to <a href={EUROSTAT_AI} target="_blank" rel="noopener noreferrer">Eurostat</a>, 20.0% of EU enterprises with 10 or more employees used AI technologies in 2025, up from 13.5% in 2024. Romania had the lowest share in the EU, at 5.2%. For a company operating here, that gap is room to move ahead of competitors, as long as the first projects are chosen carefully.
+        </p>
+        <blockquote style={{ borderLeft: "3px solid #ff6a00", padding: "16px 20px", margin: "28px 0", background: "rgba(255,106,0,0.05)", borderRadius: "0 8px 8px 0" }}>
+          <p style={{ fontStyle: "italic", fontSize: 17, color: "#c8c6c1", marginBottom: 12 }}>
+            “AI adoption needs to be widespread, and with these strategies, we will help speed up the process.”
+          </p>
+          <p style={{ fontSize: 14, color: "#666677", marginBottom: 0 }}>
+            <strong style={{ color: "#888899" }}>Ursula von der Leyen</strong>, President of the European Commission, at the launch of the EU&apos;s <a href={EC_APPLY_AI} target="_blank" rel="noopener noreferrer">Apply AI Strategy</a> in October 2025
+          </p>
+        </blockquote>
 
         <h2>What our AI consultancy covers</h2>
         <ol>
