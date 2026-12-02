@@ -178,7 +178,7 @@ export default function CeEsteUnAgentAI() {
             <strong>Automatizarea clasică</strong> urmează reguli fixe: „dacă se întâmplă X, fă Y”. E rapidă și previzibilă, dar nu se descurcă în situațiile pe care nu le-ai anticipat. Exemple concrete găsești în ghidul despre <a href="/blog/cum-sa-automatizezi-emailurile-firmei">automatizarea emailurilor</a>.
           </li>
           <li>
-            <strong>Chatbotul sau asistentul AI</strong> răspunde atunci când îl întrebi. Înțelege limbaj natural, dar nu acționează singur în alte aplicații. Despre cum îl folosești bine am scris în ghidul despre cum să <a href="/blog/intreaba-inteligenta-artificiala">întrebi inteligența artificială</a>.
+            <strong>Chatbotul sau asistentul AI</strong> răspunde atunci când îl întrebi. Înțelege limbaj natural, dar nu acționează singur în alte aplicații. Despre cum îl folosești bine am scris în ghidul despre cum să <a href="/blog/intreaba-inteligenta-artificiala">întrebi inteligența artificială</a>. Dacă vrei un chatbot pe site-ul firmei, care răspunde clienților, detaliile sunt în ghidul despre <Link href="/blog/chatbot-ai-pentru-site-romania">chatbot AI pentru site</Link>.
           </li>
           <li>
             <strong>Agentul AI</strong> primește un obiectiv, decide pașii și acționează în aplicațiile la care are acces, în limitele stabilite de tine.
