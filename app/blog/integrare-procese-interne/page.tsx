@@ -188,7 +188,7 @@ export default function IntegrareProceseInterne() {
           <li><strong>Raportare.</strong> Raportul săptămânal se face din aceleași date pe care le folosesc vânzările și facturarea, nu dintr-un tabel copiat de mână.</li>
         </ul>
         <p>
-          Ghidul despre <Link href="/blog/automatizare-date">automatizare date</Link> arată cum găsești locurile în care aceleași date se introduc de mai multe ori.
+          Ghidul despre <Link href="/blog/automatizare-date">automatizare date</Link> arată cum găsești locurile în care aceleași date se introduc de mai multe ori. Exemple de automatizări pentru fiecare departament, de la HR la contabilitate, sunt în ghidul despre <Link href="/blog/automatizare-procese-firme">automatizarea proceselor pe departamente</Link>.
         </p>
 
         <h2>Ce verifici înainte să legi aplicațiile</h2>
