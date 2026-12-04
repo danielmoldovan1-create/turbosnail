@@ -303,7 +303,7 @@ export default function ConsultantaAI() {
           <p style={{ fontSize: 15, color: "#888899", lineHeight: 1.65, marginBottom: 28, maxWidth: 440, marginLeft: "auto", marginRight: "auto" }}>
             Înscrie-te pe lista de așteptare și îți scriem în cel mult 2 zile lucrătoare. Apoi discutăm concret: ce automatizezi, cu ce impact real și ce pași urmezi.
           </p>
-          <a href="https://turbosnail.ro/#contact" style={{ display: "inline-block", background: "linear-gradient(135deg, #ff6a00, #ff5500)", color: "#fff", padding: "15px 32px", borderRadius: 12, fontFamily: "'Outfit', sans-serif", fontWeight: 700, fontSize: 15, textDecoration: "none" }}>
+          <a href="https://turbosnail.ro/programare" style={{ display: "inline-block", background: "linear-gradient(135deg, #ff6a00, #ff5500)", color: "#fff", padding: "15px 32px", borderRadius: 12, fontFamily: "'Outfit', sans-serif", fontWeight: 700, fontSize: 15, textDecoration: "none" }}>
             Înscrie-te pe lista de așteptare →
           </a>
         </div>
