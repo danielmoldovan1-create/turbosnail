@@ -4,13 +4,13 @@ import AuthorBox, { AUTHOR_LD } from "../../components/AuthorBox";
 
 export const metadata: Metadata = {
   title: "Întreabă inteligența artificială în română | TurboSnail",
-  description: "Întreabă inteligența artificială corect: ce asistent folosești în română, cum formulezi întrebarea ca să primești un răspuns util și ce date nu-i dai niciodată.",
+  description: "Unde întrebi inteligența artificială în română (ChatGPT, Gemini, Copilot sau Claude), cum formulezi întrebarea și ce date nu-i dai niciodată.",
   alternates: {
     canonical: "https://turbosnail.ro/blog/intreaba-inteligenta-artificiala",
   },
   openGraph: {
     title: "Întreabă inteligența artificială în română | TurboSnail",
-    description: "Întreabă inteligența artificială corect: ce asistent folosești în română, cum formulezi întrebarea ca să primești un răspuns util și ce date nu-i dai niciodată.",
+    description: "Unde întrebi inteligența artificială în română (ChatGPT, Gemini, Copilot sau Claude), cum formulezi întrebarea și ce date nu-i dai niciodată.",
     url: "https://turbosnail.ro/blog/intreaba-inteligenta-artificiala",
     type: "article",
     locale: "ro_RO",
