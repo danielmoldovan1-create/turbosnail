@@ -298,7 +298,7 @@ export default function IntreabaInteligentaArtificiala() {
         <p style={{ fontSize: 16, color: "#a8a6a1", marginBottom: 32, lineHeight: 1.65 }}>
           Completează formularul de contact și ne uităm împreună la ce sarcini faceți manual azi, unde un asistent AI ajută și unde merită un flux automat.
         </p>
-        <Link href="/#contact" style={{ background: "linear-gradient(135deg, #ff8c33, #ff6a00)", color: "#fff", borderRadius: 10, fontFamily: "'Outfit', sans-serif", fontWeight: 700, padding: "15px 32px", fontSize: 15, textDecoration: "none", display: "inline-block" }}>
+        <Link href="/programare" style={{ background: "linear-gradient(135deg, #ff8c33, #ff6a00)", color: "#fff", borderRadius: 10, fontFamily: "'Outfit', sans-serif", fontWeight: 700, padding: "15px 32px", fontSize: 15, textDecoration: "none", display: "inline-block" }}>
           Înscrie-te pe lista de așteptare →
         </Link>
       </section>
