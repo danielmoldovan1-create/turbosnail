@@ -65,6 +65,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: 'https://turbosnail.ro/en/blog',
+      lastModified: '2026-12-07',
+      changeFrequency: 'weekly',
+      priority: 0.6,
+    },
+    {
+      url: 'https://turbosnail.ro/en/blog/ai-adoption-romania',
+      lastModified: '2026-12-07',
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
       url: 'https://turbosnail.ro/en/ai-automation-services',
       lastModified: '2026-11-09',
       changeFrequency: 'monthly',
