@@ -16,6 +16,13 @@ export const metadata: Metadata = {
 
 const ARTICLES = [
   {
+    slug: "integrare-crm-telefonie",
+    title: "Integrare CRM telefonie: cum ajung apelurile singure în CRM și ce automatizezi întâi",
+    date: "8 decembrie 2026",
+    excerpt: "Apelurile pierdute devin sarcini, fiecare convorbire apare în fișa clientului, iar agentul sună direct din CRM. Ce automatizezi întâi și ce verifici la înregistrarea convorbirilor.",
+    tag: "Automatizare",
+  },
+  {
     slug: "automatizarea-fortei-de-vanzari",
     title: "Automatizarea forței de vânzări: ce face un soft pentru agenții de teren și ce automatizezi întâi",
     date: "1 decembrie 2026",
