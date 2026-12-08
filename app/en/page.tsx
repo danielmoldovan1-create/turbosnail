@@ -99,6 +99,7 @@ export default function EnglishHome() {
           </Link>
           <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
             <Link href="/en/ai-automation-services" style={{ fontSize: 14, color: "#888899", textDecoration: "none" }}>Services</Link>
+            <Link href="/en/blog" style={{ fontSize: 14, color: "#888899", textDecoration: "none" }}>Blog</Link>
             <a href="#contact" style={{ ...btn, padding: "10px 22px", fontSize: 13 }}>Contact →</a>
           </div>
         </div>
