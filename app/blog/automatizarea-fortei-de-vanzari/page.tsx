@@ -177,7 +177,7 @@ export default function AutomatizareaForteiDeVanzari() {
         <ul>
           <li><strong>Comenzi de pe telefon sau tabletă.</strong> Agentul alege produsele la client, iar comanda ajunge direct în programul de facturare sau în ERP, fără să mai fie rescrisă. Cum legi aplicațiile între ele am explicat în ghidul despre <Link href="/blog/integrare-procese-interne">integrarea proceselor interne</Link>.</li>
           <li><strong>Stocuri, prețuri și promoții la zi.</strong> Agentul vede pe teren ce e disponibil, așa că nu promite un produs care nu mai există.</li>
-          <li><strong>Istoricul clientului.</strong> Înainte de vizită, agentul vede ce a comandat clientul ultima dată și dacă are facturi restante.</li>
+          <li><strong>Istoricul clientului.</strong> Înainte de vizită, agentul vede ce a comandat clientul ultima dată și dacă are facturi restante. Dacă firma are o centrală telefonică în cloud, și apelurile cu clientul apar în același istoric, prin <Link href="/blog/integrare-crm-telefonie">integrarea CRM cu telefonia</Link>.</li>
           <li><strong>Planificarea vizitelor.</strong> Lista clienților de vizitat săptămâna asta, pe zone, în locul unei liste ținute în cap.</li>
           <li><strong>Rapoarte pentru manager.</strong> Vânzările pe agent, pe client și pe produs se calculează din comenzile reale, nu din tabele completate seara.</li>
         </ul>

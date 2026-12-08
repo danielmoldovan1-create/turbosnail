@@ -181,7 +181,7 @@ export default function AutomatizareCrm() {
 
         <h2>Șapte automatizări CRM, în ordinea în care merită făcute</h2>
         <ol>
-          <li><strong>Cererea nouă intră singură în CRM.</strong> Declanșatorul e formularul de pe site sau un email pe adresa de vânzări. Se creează fișa clientului, cu sursa notată. Omul nu mai copiază nimic, doar citește cererea.</li>
+          <li><strong>Cererea nouă intră singură în CRM.</strong> Declanșatorul e formularul de pe site sau un email pe adresa de vânzări. Se creează fișa clientului, cu sursa notată. Omul nu mai copiază nimic, doar citește cererea. Cererile venite la telefon pot intra la fel, prin <Link href="/blog/integrare-crm-telefonie">integrarea CRM cu telefonia</Link>.</li>
           <li><strong>Verificarea duplicatelor.</strong> Înainte să apară o fișă nouă, CRM-ul caută după email și după numele firmei. Dacă clientul există, cererea se adaugă la fișa lui.</li>
           <li><strong>Cererea ajunge la omul potrivit.</strong> După zonă, după produs sau pe rând. Managerul nu mai împarte cererile de mână, iar fiecare cerere are un responsabil din primul minut.</li>
           <li><strong>Confirmarea și prima sarcină.</strong> Clientul primește un mesaj că cererea a ajuns, iar vânzătorul o sarcină cu termen. Răspunsul de fond îl scrie tot omul. Pentru șabloane și ton, vezi ghidul despre <Link href="/blog/cum-sa-automatizezi-emailurile-firmei">automatizarea emailurilor</Link>.</li>
