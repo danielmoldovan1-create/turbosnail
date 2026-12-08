@@ -80,6 +80,7 @@ export default function VisibilityTestEn() {
           </Link>
           <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
             <Link href="/en/ai-automation-services" style={{ fontSize: 14, color: "#888899", textDecoration: "none" }}>Services</Link>
+            <Link href="/en/blog" style={{ fontSize: 14, color: "#888899", textDecoration: "none" }}>Blog</Link>
             <Link href="/en#contact" style={{ ...btn, padding: "10px 22px", fontSize: 13 }}>Contact →</Link>
           </div>
         </div>
