@@ -159,7 +159,7 @@ export default function CeInseamnaCrm() {
           Un CRM are trei părți, indiferent cum se numește programul:
         </p>
         <ul>
-          <li><strong>Baza de contacte</strong>: fiecare client sau potențial client, cu firma, persoana de contact, emailul și telefonul, într-un singur loc, nu în agendele a trei oameni.</li>
+          <li><strong>Baza de contacte</strong>: fiecare client sau potențial client, cu firma, persoana de contact, emailul și telefonul, într-un singur loc, nu în agendele a trei oameni. Apelurile pot ajunge și ele singure în fișa clientului, prin <Link href="/blog/integrare-crm-telefonie">integrarea CRM cu telefonia</Link>.</li>
           <li><strong>Istoricul</strong>: ce i-ai trimis, ce ți-a răspuns, când ați vorbit ultima dată. Oricine din echipă poate prelua discuția de unde a rămas.</li>
           <li><strong>Pipeline-ul</strong>: lista ofertelor deschise, fiecare într-o etapă (cerere nouă, ofertă trimisă, negociere, câștigată sau pierdută). Dintr-o privire vezi câte oferte ai pe masă și care stau pe loc.</li>
         </ul>
