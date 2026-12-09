@@ -24,6 +24,13 @@ export const metadata: Metadata = {
 // Newest first. Each entry is a folder in app/en/blog/.
 const ARTICLES = [
   {
+    slug: "ai-agents-small-business",
+    title: "AI agents for small businesses: what actually works and what does not yet",
+    date: "9 December 2026",
+    excerpt: "What an AI agent is compared with a chatbot or an automation, the tasks that work today, where agents still fail, the risks and how to test one safely.",
+    tag: "AI agents",
+  },
+  {
     slug: "ai-adoption-romania",
     title: "AI adoption in Romania: what the 2025 data shows and where companies should start",
     date: "7 December 2026",

@@ -71,6 +71,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     },
     {
+      url: 'https://turbosnail.ro/en/blog/ai-agents-small-business',
+      lastModified: '2026-12-09',
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
       url: 'https://turbosnail.ro/en/blog/ai-adoption-romania',
       lastModified: '2026-12-07',
       changeFrequency: 'monthly',
