@@ -220,7 +220,7 @@ export default function AiAgentsSmallBusiness() {
         <h2>The risks small businesses underestimate</h2>
         <ul>
           <li><strong>Access.</strong> An agent that can read every inbox and every customer record has more access than most employees. Give it only what the task needs.</li>
-          <li><strong>Data protection.</strong> If customer or employee data passes through the agent, the usual rules apply: a legal basis, a data processing agreement with the provider and clarity on where the data is stored.</li>
+          <li><strong>Data protection.</strong> If customer or employee data passes through the agent, the usual rules apply: a legal basis, a data processing agreement with the provider and clarity on where the data is stored. Our guide to using <Link href="/en/blog/chatgpt-company-data-gdpr">ChatGPT with company data</Link> under the GDPR covers the details.</li>
           <li><strong>Running costs.</strong> Many AI services charge by usage, and somebody has to maintain the setup when your other tools change. Count that time before you start.</li>
           <li><strong>Nobody in charge.</strong> Every agent needs an owner who reviews its log and decides what happens when it gets something wrong.</li>
         </ul>
