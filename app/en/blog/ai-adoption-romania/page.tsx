@@ -194,7 +194,7 @@ export default function AiAdoptionRomania() {
         <ul>
           <li>Local processes, such as supplier invoices, Romanian-language customer emails and reports for the local accountant, often run outside the group&apos;s systems.</li>
           <li>Local suppliers and customers may not exchange structured data, so you should plan for PDFs, scans and email.</li>
-          <li>Many teams work in two languages: Romanian with customers, suppliers and the authorities, English with headquarters. Drafting, summarising and translating that traffic by hand is work AI tools can take over, with a person checking the result.</li>
+          <li>Many teams work in two languages: Romanian with customers, suppliers and the authorities, English with headquarters. Drafting, summarising and translating that traffic by hand is work AI tools can take over, with a person checking the result. Agree first which data may go into those tools; our guide to <Link href="/en/blog/chatgpt-company-data-gdpr">ChatGPT with company data</Link> explains the GDPR side.</li>
           <li>The bottleneck is usually process clarity and data, not the technology itself.</li>
         </ul>
         <p>
