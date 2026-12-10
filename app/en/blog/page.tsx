@@ -24,6 +24,13 @@ export const metadata: Metadata = {
 // Newest first. Each entry is a folder in app/en/blog/.
 const ARTICLES = [
   {
+    slug: "chatgpt-company-data-gdpr",
+    title: "Can employees use ChatGPT with company data? GDPR rules for EU businesses",
+    date: "10 December 2026",
+    excerpt: "Which data can go into an AI assistant, why a personal account is not a business plan, the contract you need, transfers outside the EU and a one-page policy for your team.",
+    tag: "GDPR",
+  },
+  {
     slug: "ai-agents-small-business",
     title: "AI agents for small businesses: what actually works and what does not yet",
     date: "9 December 2026",

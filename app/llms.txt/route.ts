@@ -59,6 +59,7 @@ const AFTER = `## Blog
 - [Blog in English](https://turbosnail.ro/en/blog): practical articles for international companies operating in Romania.
 - [AI adoption in Romania](https://turbosnail.ro/en/blog/ai-adoption-romania): what the 2025 Eurostat data shows (5.2% of companies in Romania used AI, against an EU average of 20.0%), what counts as AI and where companies should start.
 - [AI agents for small businesses](https://turbosnail.ro/en/blog/ai-agents-small-business): what an AI agent is compared with a chatbot or an automation, which tasks work today, what does not yet, the risks and how to test one safely.
+- [ChatGPT, company data and the GDPR](https://turbosnail.ro/en/blog/chatgpt-company-data-gdpr): which data EU employees can put into an AI assistant, personal accounts versus business plans, the processor contract, transfers outside the EU and a one-page team policy.
 
 ## Contact
 
