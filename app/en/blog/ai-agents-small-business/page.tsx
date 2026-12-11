@@ -195,7 +195,7 @@ export default function AiAgentsSmallBusiness() {
           <li><strong>Inbox triage and draft replies.</strong> The agent sorts incoming emails, finds the customer in the CRM and drafts a reply. A person reads it and presses send.</li>
           <li><strong>Lead qualification.</strong> A new enquiry gets the right follow-up questions, and the answers go into the CRM before a salesperson calls.</li>
           <li><strong>Invoice and document data.</strong> The agent reads supplier, amounts and dates from PDFs and puts anything uncertain on a list for a person.</li>
-          <li><strong>Meeting scheduling.</strong> It proposes slots, books the meeting and sends the reminder.</li>
+          <li><strong>Meeting scheduling.</strong> It proposes slots, books the meeting and sends the reminder. Our page on <Link href="/en/sectors/dental-clinics">AI automation for dental clinics</Link> shows the same flow for patient appointments.</li>
           <li><strong>Research before a call.</strong> It gathers what is public about a prospect and summarises the previous conversations stored in the CRM.</li>
         </ul>
 

@@ -7,6 +7,10 @@ export const metadata: Metadata = {
   description: "Automatizări AI pe domenii: clinici stomatologice, agenții imobiliare, contabilitate, producători și piese auto. Ce automatizăm concret în fiecare.",
   alternates: {
     canonical: "https://turbosnail.ro/domenii",
+    languages: {
+      "ro-RO": "https://turbosnail.ro/domenii",
+      en: "https://turbosnail.ro/en/sectors",
+    },
   },
   openGraph: {
     title: "Automatizări AI pe domenii de activitate | TurboSnail",

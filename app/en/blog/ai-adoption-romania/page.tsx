@@ -203,7 +203,7 @@ export default function AiAdoptionRomania() {
 
         <h2>Where AI adoption in Romania should start</h2>
         <ol>
-          <li><strong>Map one process end to end.</strong> Follow a single order, invoice or customer request and note every place where someone types the same data again.</li>
+          <li><strong>Map one process end to end.</strong> Follow a single order, invoice or customer request and note every place where someone types the same data again. Typical processes for clinics, property agencies, accounting firms and distributors are on our page about <Link href="/en/sectors">AI automation by sector</Link>.</li>
           <li><strong>Connect the systems before adding AI.</strong> Decide where each type of data lives and link the applications the process uses, so information entered once reaches the others.</li>
           <li><strong>Add AI where text needs understanding.</strong> Emails written in free text, PDF invoices from foreign suppliers and scanned receipts are where AI saves the most time. Whether a task needs an agent or a simpler automation is covered in our guide to <Link href="/en/blog/ai-agents-small-business">AI agents for small businesses</Link>.</li>
           <li><strong>Keep a person on the exceptions.</strong> Anything the automation is not sure about goes to a short list that someone checks.</li>

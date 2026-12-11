@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Breadcrumb from "../../components/Breadcrumb";
 import { DOMAINS } from "../data";
+import { SECTORS } from "../../en/sectors/data";
 import Link from "next/link";
 
 const STEP_TITLES = ["Audit gratuit", "Plan clar", "Implementare", "Rezultate măsurabile"];
@@ -14,11 +15,19 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const domain = DOMAINS.find((d) => d.slug === slug);
   if (!domain) return {};
+  const url = `https://turbosnail.ro/domenii/${domain.slug}`;
+  const en = SECTORS.find((s) => s.roSlug === domain.slug);
   return {
     title: domain.metaTitle,
     description: domain.metaDescription,
     alternates: {
-      canonical: `https://turbosnail.ro/domenii/${domain.slug}`,
+      canonical: url,
+      ...(en && {
+        languages: {
+          "ro-RO": url,
+          en: `https://turbosnail.ro/en/sectors/${en.slug}`,
+        },
+      }),
     },
     openGraph: {
       title: domain.metaTitle,
