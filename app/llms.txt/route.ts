@@ -56,6 +56,7 @@ const AFTER = `## Blog
 ## English
 
 - [AI consulting in Romania](https://turbosnail.ro/en/ai-consulting-romania): AI consultancy in English for companies in Romania: process audit, prioritised plan, automations and conversational AI.
+- [Sectors](https://turbosnail.ro/en/sectors): what we automate by sector, in English: [dental clinics](https://turbosnail.ro/en/sectors/dental-clinics), [real estate agencies](https://turbosnail.ro/en/sectors/real-estate-agencies), [accounting firms](https://turbosnail.ro/en/sectors/accounting-firms), [manufacturers and distributors](https://turbosnail.ro/en/sectors/manufacturers-distributors) and [auto parts shops and car service](https://turbosnail.ro/en/sectors/auto-parts-service).
 - [Blog in English](https://turbosnail.ro/en/blog): practical articles for international companies operating in Romania.
 - [AI adoption in Romania](https://turbosnail.ro/en/blog/ai-adoption-romania): what the 2025 Eurostat data shows (5.2% of companies in Romania used AI, against an EU average of 20.0%), what counts as AI and where companies should start.
 - [AI agents for small businesses](https://turbosnail.ro/en/blog/ai-agents-small-business): what an AI agent is compared with a chatbot or an automation, which tasks work today, what does not yet, the risks and how to test one safely.

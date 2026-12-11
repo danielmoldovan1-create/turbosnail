@@ -65,6 +65,42 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: 'https://turbosnail.ro/en/sectors',
+      lastModified: '2026-12-11',
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://turbosnail.ro/en/sectors/dental-clinics',
+      lastModified: '2026-12-11',
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://turbosnail.ro/en/sectors/real-estate-agencies',
+      lastModified: '2026-12-11',
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://turbosnail.ro/en/sectors/accounting-firms',
+      lastModified: '2026-12-11',
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://turbosnail.ro/en/sectors/manufacturers-distributors',
+      lastModified: '2026-12-11',
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
+      url: 'https://turbosnail.ro/en/sectors/auto-parts-service',
+      lastModified: '2026-12-11',
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
       url: 'https://turbosnail.ro/en/blog',
       lastModified: '2026-12-07',
       changeFrequency: 'weekly',
