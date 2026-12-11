@@ -3,13 +3,13 @@ import Link from "next/link";
 import AuthorBox, { AUTHOR_LD } from "../../components/AuthorBox";
 
 export const metadata: Metadata = {
-  title: "Cum să automatizezi emailurile firmei: ghid practic | TurboSnail",
+  title: "Procesare automată emailuri: ce preiei automat în firmă | TurboSnail",
   description: "Automatizare email: cum să automatizezi emailurile firmei, ce pleacă automat, ce rămâne scris de un om și cum pornești fără să riști relația cu clienții.",
   alternates: {
     canonical: "https://turbosnail.ro/blog/cum-sa-automatizezi-emailurile-firmei",
   },
   openGraph: {
-    title: "Cum să automatizezi emailurile firmei: ghid practic | TurboSnail",
+    title: "Procesare automată emailuri: ce preiei automat în firmă | TurboSnail",
     description: "Automatizare email: cum să automatizezi emailurile firmei, ce pleacă automat, ce rămâne scris de un om și cum pornești fără să riști relația cu clienții.",
     url: "https://turbosnail.ro/blog/cum-sa-automatizezi-emailurile-firmei",
     type: "article",
