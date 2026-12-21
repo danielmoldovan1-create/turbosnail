@@ -1,4 +1,4 @@
-# Plan SEO turbosnail.ro: 19 octombrie - 14 decembrie 2026
+# Plan SEO turbosnail.ro: 19 octombrie 2026 - 31 ianuarie 2027
 
 ## Obiectiv
 Mai multe pagini pe prima pagină Google pentru căutările unde avem deja afișări, apoi mai multe clickuri și cereri de contact.
@@ -16,6 +16,8 @@ Mai multe pagini pe prima pagină Google pentru căutările unde avem deja afiș
 - Miercuri: GEO pe 2-3 dintre primele 10 pagini după afișări: o cifră cu sursă, un citat de expert și o definiție clară la început, cu sursele deschise în rulare.
 - Joi: o pagină nouă cu intenție de cumpărare (integrări cu programe românești sau un domeniu nou). Cererea se verifică întâi (GSC, Semrush, ce apare în căutare).
 - Vineri: teste de title și meta pe paginile de pe prima pagină fără clickuri, plus o îmbunătățire de CRO (formulare, butoane, casete).
+- Din 7 dec. (cerut de Daniel): în plus, 2 articole în engleză pe săptămână, pe subiecte care se caută, nu doar despre România.
+- Din 21 dec.: fără teste noi de title. Din 3 teste (platforme, procese firme, emailuri), niciunul n-a adus clickuri, iar la emailuri pagina a căzut de la 308 la 24 de afișări. Vinerea rămân reveniri și CRO.
 - Fereastra de 14 zile (21 pentru paginile cu peste 100 de afișări pe săptămână) se aplică doar paginilor cu peste 20 de afișări pe săptămână.
 - Schimbările sigure din CLAUDE.md (linkuri interne, ancore, secțiuni noi pentru query-uri care au deja afișări) se fac în orice zi, în tranșe de maxim 6 fișiere.
 
@@ -90,6 +92,15 @@ Reguli:
 | agenție AI | / (title din 20 nov.) | linkurile spre homepage rămân cu ancora exactă „automatizări AI” (CLAUDE.md) |
 | AI automation agency (în engleză) | /en (din 9 nov.) | „AI automation agency”, doar din paginile în engleză |
 | AI automation services (în engleză) | /en/ai-automation-services (din 9 nov.) | „AI automation services”, doar din paginile în engleză |
+| integrare CRM telefonie | /blog/integrare-crm-telefonie (din 8 dec.) | „integrarea CRM cu telefonia” |
+| AI adoption in Romania (în engleză) | /en/blog/ai-adoption-romania (din 7 dec.) | „AI adoption in Romania”, doar din paginile în engleză |
+| AI agents for small business (în engleză) | /en/blog/ai-agents-small-business (din 9 dec.) | „AI agents for small businesses” |
+| ChatGPT and company data (în engleză) | /en/blog/chatgpt-company-data-gdpr (din 10 dec.) | „ChatGPT with company data” |
+| AI automation by sector (în engleză) | /en/sectors (din 11 dec.) | „AI automation by sector”; spre fiecare sector, „AI automation for …” cu numele sectorului |
+| automatizare procese HR | /blog/automatizare-procese-hr (programat pe 22 dec.) | „automatizarea proceselor HR” |
+| how to choose an AI consultant (în engleză) | /en/blog/how-to-choose-an-ai-consultant (programat pe 23 dec.) | „how to choose an AI consultant” |
+| RO e-Factura for foreign companies (în engleză) | /en/blog/ro-e-factura-foreign-companies (programat pe 24 dec.) | „RO e-Factura for foreign companies” |
+| integrare CRM (serviciu) | /servicii/integrare-crm (programat pe 24 dec.) | „integrare CRM” |
 
 Situația pe 26 octombrie: 8 din 18 articole nu primeau niciun link din textul altor pagini (automatizare documente, agenți AI în firmă, automatizări AI pentru afaceri și cele 5 articole despre automatizarea proceselor), iar ancora „automatizări AI” trimitea și la homepage (21 de pagini), și la /servicii/automatizari-ai (9 pagini plus meniul).
 
@@ -147,29 +158,52 @@ Situația pe 26 octombrie: 8 din 18 articole nu primeau niciun link din textul a
 - 3 dec. (joi): fără pagină nouă (nicio căutare comercială cu cerere și fără pagină); reparația celor 4 pagini, după rezultatul inspecției.
 - 4 dec. (vineri): meta nouă pe întreabă inteligența artificială; butonul final spre /programare în 5 articole (programat).
 
+## Săptămâna 7-11 decembrie
+- 7 dec. (luni): export GSC: 2 clickuri față de 7, 1.498 de afișări față de 1.183. Vercel: 45 de vizitatori, 2 din Google, nicio înscriere. Daniel: blog în engleză, minim 2 articole EN pe săptămână, pe subiecte care se caută, scrise mai bine decât ce există. Reddit nu se poate citi automat (403).
+- 8 dec. (marți): articolul „Integrare CRM telefonie” (/blog/integrare-crm-telefonie) și linkul „Blog” în meniul paginilor în engleză.
+- 9-10 dec.: articolele EN „AI agents for small business” și „ChatGPT, company data and GDPR”.
+- 11 dec. (vineri): testul de title pe articolul despre emailuri; paginile de sector în engleză (/en/sectors și 5 sectoare, cerute de Daniel pe 11 dec.), cu hreflang reciproc pe /domenii.
+
+## Săptămâna 14-18 decembrie
+- 15 dec. (marți): export GSC: 9 clickuri față de 2, 1.649 de afișări față de 1.674. Vercel: 33 de vizitatori, 8 din Google. O înscriere pe lista de așteptare, prima din 23 nov.: o firmă de contabilitate și salarizare, intrată direct pe /domenii/firme-contabilitate (sursa „direct”). Lista de propuneri n-a primit răspuns, deci nu s-a publicat nimic.
+
+## Săptămâna 21-25 decembrie
+- 21 dec. (luni): export GSC: 4 clickuri față de 9, 1.409 afișări față de 1.794 (fără articolul despre emailuri, -7%). Daniel a aprobat toată lista („Fă toate”).
+- 22 dec. (marți): articolul „Automatizare procese HR” (/blog/automatizare-procese-hr), apoi linkurile spre el (programat).
+- 23 dec. (miercuri): articolul EN „How to choose an AI consultant”; scoaterea GEO-ului din 2 dec. de pe /en/ai-consulting-romania (24 de afișări, a treia săptămână sub pragul de 30); GEO pe /blog/ce-inseamna-crm și /blog/automatizare-procese-contabile (programat).
+- 24 dec. (joi): articolul EN despre RO e-Factura pentru firmele străine; pagina de serviciu „Integrare CRM” (/servicii/integrare-crm), cu cerere mică: „integrare sistem crm” 8 afișări pe 64, „integrare crm” 4 pe 21 (programat).
+- 25 dec. (vineri): revenire la title-urile vechi pe emailuri și pe procese firme; formularul listei direct pe cele 5 pagini /domenii (programat).
+- 28 dec. (luni): verificarea testului de meta pe „întreabă AI” (din 4 dec.), cu exportul nou.
+
 ## Repere (nu promisiuni)
 - 30 noiembrie: toate paginile au afișări în GSC și 5 query-uri sunt în top 10. Rezultat (exportul din 30 nov.): 24 de query-uri în top 10, cele mai multe din familia „întreabă AI” (atins); cel puțin 5 pagini fără afișări (ratat).
-- 31 decembrie: peste 30 de clickuri pe lună.
+- 31 decembrie: peste 30 de clickuri pe lună. Stare pe 21 dec.: 13 clickuri în ultimele două săptămâni (9 și 4).
 
 ## Evaluări fixe
 - 28 octombrie: modificările din 7 octombrie (canonical, titluri, homepage, primele 2 articole).
 - 5 noiembrie: modificările din 15 octombrie (citate verificate, estimări, articolele "automatizare date" și "ce este un agent AI"). Făcută cu exportul pe perioada exactă (15 oct. - 4 nov. față de 24 sep. - 14 oct.): seo-data/reports/2026-11-05.md.
 - 16 noiembrie: modificările din 26-30 octombrie (tranșele A, B și C de linkuri, articolele AI Act și GDPR, pagina în engleză, LinkedIn). Export GSC 26 oct. - 14 nov. față de 6-25 oct. Făcută pe 16 nov., cu exportul pe perioada exactă: seo-data/reports/2026-11-16.md.
+- 21 decembrie: testele de title din 27 nov. și 11 dec. Platforme: „platforme de automatizare” de pe 7,8 pe 13,7, apoi înapoi pe 7,9, tot fără clickuri; title-ul rămâne. Procese firme: query-ul de pe 9,9 pe 26,4, fără clickuri; revenire pe 25 dec. Emailuri: pagina de la 308 la 24 de afișări, „procesare automata emailuri” de pe 8,1 pe 35,2; revenire pe 25 dec., la 14 zile de la test.
 
 ## Ce îmi trimite Daniel (cu reminder de la Claude)
 - În fiecare luni: exportul GSC pe ultimele 7 zile, comparat cu perioada anterioară.
 - Trimis pe 30 nov.: exportul GSC pe 7 zile, cu comparație; captura Vercel pe Production (din 23 nov.: 30 de vizitatori, 76 de afișări de pagină, 7 din Google; 36% din SUA și China, probabil roboți); niciun formular completat din 23 nov.
-- De trimis (cerut pe 30 nov., reminder pe 1 dec.): Inspectare URL („Page indexing” și „Google-selected canonical”) pentru /blog/automatizare-procese-firme, /blog/automatizare-procese-contabile, /blog/ce-este-inteligenta-artificiala și /blog/chatbot-ai-pentru-site-romania.
+- Trimis pe 1-2 dec.: Inspectare URL pe cele 4 pagini (toate indexate, cu canonical propriu) și cererea de indexare.
 - Decis pe 30 nov. (Daniel: „Sunt de acord”): punctele 3-8 din raportul de luni (articolul despre automatizarea forței de vânzări, revenirea pe documente, GEO pe pagina în engleză, fără pagină nouă joi, meta pe întreabă AI, butoanele finale spre /programare).
 - Trimis pe 2 nov.: pagina pentru „ai pentru companii” (/servicii/consultanta-ai) și Inspectează URL pe cele 4 pagini (toate indexate).
 - Trimis pe 3 nov.: paginile pentru „automatizare documente” (în 3 luni: /blog/automatizare-date 43 de afișări, /blog/automatizare-documente 19) și cererea de indexare pentru /blog/ce-inseamna-crm și cele 3 articole cu linkuri spre el.
 - Trimis pe 5 nov.: exportul GSC 15 oct. - 4 nov., comparat cu 24 sep. - 14 oct.
 - Trimis pe 9 nov.: exportul GSC 2-8 nov.; Keyword Gap Semrush cu consultant-ai, itfusion și cosmoconsult (nimic pentru noi, în afară de „soluții business intelligence”, lăsat deocamdată); decizia pentru engleză: turbosnail.ro/en.
 - Trimis pe 16 nov.: exportul GSC 26 oct. - 14 nov., comparat cu 6-25 oct., și exportul 9-15 nov. (fără comparație).
+- Trimis pe 7 dec.: exportul GSC și captura Vercel (nicio înscriere). Decis pe 8 dec. („Da la toate”): linkul „Blog” în meniul EN, articolul despre CRM și telefonie, testul de title pe emailuri.
+- Cerut pe 11 dec.: paginile de sector în engleză (făcute în aceeași zi).
+- Trimis pe 15 dec.: exportul GSC, captura Vercel și emailul cu o înscriere (vezi săptămâna 14-18 dec.).
+- Trimis pe 21 dec.: exportul GSC. Decis tot atunci („Fă toate”): toate punctele din lista de luni (vezi săptămâna 21-25 dec.).
+- De decis: linkul „Sectors” în meniul paginilor în engleză (întrebat pe 11 dec.); Reddit, prin linkuri trimise de Daniel sau o cheie API (întrebat pe 7 dec.).
 - De făcut de Daniel (to do, cu reminder lunea și din când în când în timpul săptămânii; aprobat ca listă pe 16 nov.):
   - autoritate: profiluri pe Clutch și GoodFirms (directoare de agenții); Google Business Profile pentru TurboSnail, dacă nu există; Bing Webmaster Tools, importat din Search Console;
   - Vercel → Analytics: confirmat pe 27 nov. (pornit pe 23 nov.; în ultimele 7 zile 21 de vizitatori, 30 de afișări de pagină, 6 vizitatori din Google). De citit pe Production, nu pe All Environments.
-  - GSC → Inspectează URL pentru https://turbosnail.ro/blog/automatizare-procese-business-ghid-2026 și https://turbosnail.ro/blog/sisteme-control-procese-afaceri (0 afișări din 26 oct.); dacă scrie „URL is not on Google”, Solicită indexarea.
+  - GSC → URL Inspection → Request indexing pentru https://turbosnail.ro/blog/automatizarea-fortei-de-vanzari (0 afișări din 1 dec.), https://turbosnail.ro/blog/vizibilitate-ai și https://turbosnail.ro/servicii/chatbot-ai-romania (aprobat ca to-do pe 21 dec.). Închise: ghidul din 2026 (redirect 308 spre articolul central) și sisteme de control (are afișări).
 - De trimis: datele firmei pentru /en/legal și politica de confidențialitate (denumirea legală, adresa, Nr. Reg. Com., CUI), cerute de art. 5 din Directiva 2000/31/CE; acum pe site scrie doar „Timișoara, România”.
 - Decis pe 27 nov. (Daniel: „1 decizii good to go”): title-ul vechi la articolul despre chatbot, articolul „Integrare procese interne”, pagina „Consultanță AI București”, testele de title pe platforme și pe procese firme.
 - Decis pe 19 nov.: rămâne lista de așteptare, cu răspuns în cel mult 2 zile lucrătoare; butoanele existente nu se schimbă. Primit: aproximativ 2 formulare în ultimele 30 de zile.
