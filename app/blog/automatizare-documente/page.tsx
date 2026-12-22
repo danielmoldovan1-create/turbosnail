@@ -181,7 +181,7 @@ export default function AutomatizareDocumente() {
           <li><strong>Contractele standard:</strong> nu le citește nimeni integral în locul tău, dar sistemul poate extrage părțile, valoarea, durata și data de reînnoire, ca să nu-ți scape nicio scadență.</li>
         </ul>
         <p>
-          Documentele rare sau foarte diferite între ele, cum sunt contractele negociate punct cu punct, rămân mai bine în grija unui om. Automatizarea câștigă la volum și repetiție, nu la excepții.
+          Documentele rare sau foarte diferite între ele, cum sunt contractele negociate punct cu punct, rămân mai bine în grija unui om. Automatizarea câștigă la volum și repetiție, nu la excepții. Documentele de personal, de la adeverințe la actele adiționale, sunt în ghidul despre <Link href="/blog/automatizare-procese-hr">automatizarea proceselor HR</Link>.
         </p>
 
         <h2>Cum funcționează automatizarea documentelor într-o firmă</h2>

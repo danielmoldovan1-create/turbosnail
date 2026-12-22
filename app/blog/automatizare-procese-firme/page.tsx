@@ -181,7 +181,7 @@ export default function AutomatizareProceseFireme() {
 
         <h3>Administrare concedii</h3>
         <p>
-          Cererea de concediu declanșează automat notificarea managerului, verificarea soldului de zile și actualizarea calendarului echipei. Niciun email pierdut, niciun tabel Excel actualizat manual.
+          Cererea de concediu declanșează automat notificarea managerului, verificarea soldului de zile și actualizarea calendarului echipei. Niciun email pierdut, niciun tabel Excel actualizat manual. Pontajul, adeverințele, datele pentru salarizare și reminderele pentru termene sunt în ghidul despre <Link href="/blog/automatizare-procese-hr">automatizarea proceselor HR</Link>.
         </p>
 
         <blockquote>
