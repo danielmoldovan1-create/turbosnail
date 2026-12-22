@@ -16,6 +16,13 @@ export const metadata: Metadata = {
 
 const ARTICLES = [
   {
+    slug: "automatizare-procese-hr",
+    title: "Automatizare procese HR: ce preiei automat, de la angajare la plecare, și ce rămâne la oameni",
+    date: "22 decembrie 2026",
+    excerpt: "Concedii, pontaj, adeverințe, angajări și plecări, datele pentru contabil și reminderele pentru termene: ce automatizezi întâi în HR, ce face REGES-ONLINE și ce decizii rămân la oameni.",
+    tag: "Automatizare",
+  },
+  {
     slug: "integrare-crm-telefonie",
     title: "Integrare CRM telefonie: cum ajung apelurile singure în CRM și ce automatizezi întâi",
     date: "8 decembrie 2026",
