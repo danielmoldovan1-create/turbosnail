@@ -184,7 +184,7 @@ export default function IntegrareProceseInterne() {
           <li><strong>Vânzări și facturare.</strong> Comanda confirmată în magazinul online sau în CRM devine factură, fără să mai fie tastată. Clientul o primește pe email, iar agentul vede în CRM că s-a facturat.</li>
           <li><strong>Facturare și stocuri.</strong> Fiecare produs facturat scade singur din stoc. Când stocul trece sub pragul stabilit, primești lista cu ce trebuie comandat de la furnizori.</li>
           <li><strong>Încasări și vânzări.</strong> Plata din extrasul de cont marchează factura ca achitată și apare la client în CRM, așa că nimeni nu mai sună pentru o factură plătită. Potrivirea extrasului cu facturile e descrisă în ghidul despre <Link href="/blog/automatizare-procese-contabile">automatizare procese contabile</Link>.</li>
-          <li><strong>HR.</strong> Datele unui angajat nou se introduc o singură dată și ajung în pontaj, în calendarul echipei și în lista conturilor de creat.</li>
+          <li><strong>HR.</strong> Datele unui angajat nou se introduc o singură dată și ajung în pontaj, în calendarul echipei și în lista conturilor de creat. Restul fluxurilor de personal, de la concedii la datele pentru salarizare, sunt în ghidul despre <Link href="/blog/automatizare-procese-hr">automatizarea proceselor HR</Link>.</li>
           <li><strong>Raportare.</strong> Raportul săptămânal se face din aceleași date pe care le folosesc vânzările și facturarea, nu dintr-un tabel copiat de mână.</li>
         </ul>
         <p>
