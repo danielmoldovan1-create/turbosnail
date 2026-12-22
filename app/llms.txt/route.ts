@@ -52,6 +52,7 @@ const AFTER = `## Blog
 - [Integrare procese interne](https://turbosnail.ro/blog/integrare-procese-interne): cum legi vânzările, facturarea, stocurile, HR-ul și raportarea ca datele să circule singure, în ce ordine faci legăturile și ce verifici înainte (date duplicate, cine răspunde de flux, date personale).
 - [Automatizarea forței de vânzări](https://turbosnail.ro/blog/automatizarea-fortei-de-vanzari): ce face un soft pentru agenții de vânzări de teren (comenzi de pe telefon, stocuri și prețuri la zi, istoricul clientului, rapoarte), ce automatizezi întâi și ce rămâne la agent.
 - [Integrare CRM telefonie](https://turbosnail.ro/blog/integrare-crm-telefonie): apelurile pierdute devin sarcini, apelurile apar singure în fișa clientului, ce automatizezi întâi și ce verifici la înregistrarea convorbirilor.
+- [Automatizare procese HR](https://turbosnail.ro/blog/automatizare-procese-hr): concedii, pontaj, documente HR, angajări și plecări, datele pentru salarizarea externalizată, remindere pentru termene, legătura cu REGES-ONLINE și ce decizii rămân la oameni.
 
 ## English
 

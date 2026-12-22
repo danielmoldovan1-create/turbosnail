@@ -317,6 +317,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: 'https://turbosnail.ro/blog/automatizare-procese-hr',
+      lastModified: '2026-12-22',
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
       url: 'https://turbosnail.ro/blog/integrare-crm-telefonie',
       lastModified: '2026-12-08',
       changeFrequency: 'monthly',
