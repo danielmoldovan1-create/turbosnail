@@ -62,6 +62,7 @@ const AFTER = `## Blog
 - [AI adoption in Romania](https://turbosnail.ro/en/blog/ai-adoption-romania): what the 2025 Eurostat data shows (5.2% of companies in Romania used AI, against an EU average of 20.0%), what counts as AI and where companies should start.
 - [AI agents for small businesses](https://turbosnail.ro/en/blog/ai-agents-small-business): what an AI agent is compared with a chatbot or an automation, which tasks work today, what does not yet, the risks and how to test one safely.
 - [ChatGPT, company data and the GDPR](https://turbosnail.ro/en/blog/chatgpt-company-data-gdpr): which data EU employees can put into an AI assistant, personal accounts versus business plans, the processor contract, transfers outside the EU and a one-page team policy.
+- [How to choose an AI consultant](https://turbosnail.ro/en/blog/how-to-choose-an-ai-consultant): what an AI consultant does, the four deliverables to expect (process inventory, prioritisation, plan, pilot), questions to ask before signing, red flags, how to measure the result and what stays with your team.
 
 ## Contact
 
