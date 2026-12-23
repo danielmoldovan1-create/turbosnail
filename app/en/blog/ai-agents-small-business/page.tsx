@@ -236,7 +236,7 @@ export default function AiAgentsSmallBusiness() {
 
         <h2>How to measure whether it pays off</h2>
         <p>
-          Before the test, write down the hours the task takes each week, as estimated by the people who do it, the error rate and the response time. After a month, compare the same three numbers. If the drafts need so many corrections that nobody saves time, a simpler automation is the better answer.
+          Before the test, write down the hours the task takes each week, as estimated by the people who do it, the error rate and the response time. After a month, compare the same three numbers. If the drafts need so many corrections that nobody saves time, a simpler automation is the better answer. If you bring in outside help for the test, our guide on <Link href="/en/blog/how-to-choose-an-ai-consultant">how to choose an AI consultant</Link> lists the questions to ask before you sign.
         </p>
         <p>
           This is how we approach <Link href="/en/ai-consulting-romania">AI consulting</Link> for small and mid-sized companies: one task, one measurement, then the next. When the plan is clear, our <Link href="/en/ai-automation-services">AI automation services</Link> cover the build, with or without agents. For where European companies stand, see our article on <Link href="/en/blog/ai-adoption-romania">AI adoption in Romania</Link>.
