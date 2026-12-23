@@ -3,6 +3,8 @@ import Link from "next/link";
 import AuthorBox, { AUTHOR_LD } from "../../components/AuthorBox";
 
 const ANAF_GHID = "https://static.anaf.ro/static/10/Anaf/AsistentaContribuabili_r/Ghid_RO_eFactura.pdf";
+const EUROSTAT_AI_RAPORT = "https://ec.europa.eu/eurostat/web/products-statistical-reports/w/ks-01-26-009";
+const EUROSTAT_AI_2026 = "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261215-2";
 const G4MEDIA = "https://www.g4media.ro/contabilii-romani-se-declara-multumiti-de-amploarea-pe-care-a-luat-o-inteligenta-artificiala-ai-ul-da-solutii-ne-ajuta-ca-sa-procesam-mai-rapid-cifrele-documentele-sa-putem-prelucra-date.html";
 const TITLE = "Automatizare procese contabile: de unde începi | TurboSnail";
 const DESCRIPTION = "Automatizare procese contabile pe înțeles: facturi, plăți, încasări și actele pentru contabil, în ce ordine le automatizezi și ce rămâne la om.";
@@ -162,6 +164,9 @@ export default function AutomatizareProceseContabile() {
         </p>
         <p>
           Inteligența artificială intră acolo unde trebuie înțeles un text sau o imagine: poza unui bon, factura PDF a unui furnizor din străinătate, emailul în care un client explică de ce n-a plătit. Restul îl fac regulile simple. Automatizarea nu înlocuiește programul de contabilitate și nici pe contabil. Pregătește datele, iar contabilul le verifică și le înregistrează.
+        </p>
+        <p>
+          AI-ul în contabilitate nu mai e o excepție. Potrivit unui <a href={EUROSTAT_AI_RAPORT} target="_blank" rel="noopener noreferrer">raport Eurostat</a>, în 2025, 23,1% dintre firmele din UE care foloseau AI îl foloseau în contabilitate, controlling sau managementul financiar, iar în România 16,3% dintre firmele care foloseau AI. Firmele românești abia încep însă: în 2026, doar 12,0% dintre cele cu cel puțin 10 angajați foloseau AI, cea mai mică proporție din UE, unde media era 32,5%, arată <a href={EUROSTAT_AI_2026} target="_blank" rel="noopener noreferrer">datele Eurostat din decembrie 2026</a>.
         </p>
 
         <h2>Unde se pierde timpul în contabilitatea unei firme mici</h2>
