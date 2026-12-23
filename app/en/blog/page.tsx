@@ -24,6 +24,13 @@ export const metadata: Metadata = {
 // Newest first. Each entry is a folder in app/en/blog/.
 const ARTICLES = [
   {
+    slug: "how-to-choose-an-ai-consultant",
+    title: "How to choose an AI consultant: what the work includes and what to ask",
+    date: "23 December 2026",
+    excerpt: "What an AI consultant does, the four things you should receive, questions to ask before you sign, red flags, how to measure the result and what should stay with your team.",
+    tag: "AI consulting",
+  },
+  {
     slug: "chatgpt-company-data-gdpr",
     title: "Can employees use ChatGPT with company data? GDPR rules for EU businesses",
     date: "10 December 2026",
