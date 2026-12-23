@@ -233,7 +233,7 @@ export default function AiAdoptionRomania() {
 
         <h2>How to measure whether it worked</h2>
         <p>
-          Before the first project, write down three numbers for the last month: the hours the team spent on the process, as estimated by the people who do the work, the number of errors that reached customers or the accountant, and the delay between a request and its completion. After a month with the automation running, compare the same three numbers. If nothing changed, the problem is the process, not the tool.
+          Before the first project, write down three numbers for the last month: the hours the team spent on the process, as estimated by the people who do the work, the number of errors that reached customers or the accountant, and the delay between a request and its completion. After a month with the automation running, compare the same three numbers. If nothing changed, the problem is the process, not the tool. If you plan to bring in outside help, our guide on <Link href="/en/blog/how-to-choose-an-ai-consultant">how to choose an AI consultant</Link> covers what the work should include and the red flags to watch for.
         </p>
         <p>
           This is how we approach <Link href="/en/ai-consulting-romania">AI consulting in Romania</Link>: one process, one measurement, then the next. When the plan is clear, our <Link href="/en/ai-automation-services">AI automation services</Link> cover the build, in English or Romanian.
