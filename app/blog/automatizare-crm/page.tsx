@@ -217,7 +217,7 @@ export default function AutomatizareCrm() {
           Majoritatea CRM-urilor au reguli incluse, de tipul „când se întâmplă X, fă Y”. Pentru fluxurile care rămân în interiorul CRM-ului, cum sunt alocarea, sarcinile și etapele, sunt de obicei suficiente și ușor de întreținut.
         </p>
         <p>
-          Când fluxul trece prin mai multe aplicații (formularul de pe site, emailul, programul de facturare, un tabel), regulile din CRM nu mai ajung. Atunci folosești o platformă care leagă aplicațiile între ele, ca Make, n8n, Zapier sau Power Automate. Diferențele dintre ele sunt în ghidul despre <Link href="/blog/platforme-de-automatizare">platforme de automatizare</Link>.
+          Când fluxul trece prin mai multe aplicații (formularul de pe site, emailul, programul de facturare, un tabel), regulile din CRM nu mai ajung. Atunci folosești o platformă care leagă aplicațiile între ele, ca Make, n8n, Zapier sau Power Automate. Diferențele dintre ele sunt în ghidul despre <Link href="/blog/platforme-de-automatizare">platforme de automatizare</Link>. Ce aplicații se leagă de obicei de CRM și în ce pași se face legătura vezi pe pagina despre <Link href="/servicii/integrare-crm">integrare CRM</Link>.
         </p>
         <p>
           Regula practică: ce se întâmplă în CRM rămâne în CRM, iar ce trece prin mai multe aplicații merge în platformă. În ambele cazuri, fiecare automatizare are un om care știe că există și ce face.

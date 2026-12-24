@@ -206,7 +206,7 @@ export default function IntegrareCrmTelefonie() {
 
         <h2>De ce ai nevoie: telefonie în cloud, CRM și o legătură</h2>
         <p>
-          Începi cu ce ai. Multe centrale telefonice în cloud au legături gata făcute cu CRM-urile cunoscute, iar acestea sunt cele mai ușor de întreținut. Verifici întâi lista lor de integrări. Când legătura directă lipsește, o poate face o platformă de automatizare care primește evenimentele de la centrală și le trimite în CRM. Cum alegi o astfel de platformă am explicat în ghidul despre <Link href="/blog/platforme-de-automatizare">platforme de automatizare</Link>.
+          Începi cu ce ai. Multe centrale telefonice în cloud au legături gata făcute cu CRM-urile cunoscute, iar acestea sunt cele mai ușor de întreținut. Verifici întâi lista lor de integrări. Când legătura directă lipsește, o poate face o platformă de automatizare care primește evenimentele de la centrală și le trimite în CRM. Cum alegi o astfel de platformă am explicat în ghidul despre <Link href="/blog/platforme-de-automatizare">platforme de automatizare</Link>. Cum decurge o astfel de legătură, de la harta datelor la testare, vezi pe pagina despre <Link href="/servicii/integrare-crm">integrare CRM</Link>.
         </p>
         <p>
           Cu telefoane mobile obișnuite, conectarea CRM-ului la telefonie e mai greu de făcut, iar de obicei se trece pe o centrală în cloud. Telefonia e doar una dintre legături: aceeași logică, cu date introduse o dată și citite peste tot, o găsești în ghidul despre <Link href="/blog/integrare-procese-interne">integrarea proceselor interne</Link>. Iar celelalte automatizări din CRM, de la alocarea cererilor la rapoarte, sunt în ghidul despre <Link href="/blog/automatizare-crm">automatizare CRM</Link>.
