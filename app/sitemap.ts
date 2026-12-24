@@ -179,6 +179,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: 'https://turbosnail.ro/servicii/integrare-crm',
+      lastModified: '2026-12-24',
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: 'https://turbosnail.ro/programare',
       lastModified: '2026-11-19',
       changeFrequency: 'monthly',

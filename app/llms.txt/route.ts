@@ -13,6 +13,7 @@ Conținutul site-ului este în limba română și se adresează antreprenorilor 
 
 - [Servicii (prezentare generală)](https://turbosnail.ro/servicii): toate serviciile TurboSnail într-un singur loc.
 - [Automatizări AI](https://turbosnail.ro/servicii/automatizari-ai): automatizarea proceselor repetitive din firmă (email, CRM, facturare, raportare).
+- [Integrare CRM](https://turbosnail.ro/servicii/integrare-crm): legăm CRM-ul de formularele de pe site, email, telefonie, programul de facturare și magazinul online, ca datele despre clienți să intre o singură dată.
 - [Consultanță AI](https://turbosnail.ro/servicii/consultanta-ai): audit operațional și plan clar de implementare înainte de orice investiție.
 - [Consultanță AI București](https://turbosnail.ro/consultanta-ai-bucuresti): consultanță AI de la distanță pentru firmele din București: cum lucrăm online, pentru ce firme are sens și ce pregătești înainte de prima discuție.
 - [Chatbot AI în Română](https://turbosnail.ro/servicii/chatbot-ai-romania): asistent virtual pentru site care răspunde clienților în limba română.
