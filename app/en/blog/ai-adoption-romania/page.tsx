@@ -225,7 +225,7 @@ export default function AiAdoptionRomania() {
 
         <h2>A first project that fits most companies</h2>
         <p>
-          Supplier invoices are a good place to start. If your company is established in Romania, invoices from Romanian suppliers reach you through RO e-Factura as structured files, so a flow can download them, match them to purchase orders and pass them to the accountant without anyone retyping them. Invoices from foreign suppliers usually arrive as PDFs by email: AI reads the supplier, the amounts and the dates, and anything it is unsure about goes on a list for a person to check.
+          Supplier invoices are a good place to start. If your company is established in Romania, invoices from Romanian suppliers reach you through RO e-Factura as structured files, so a flow can download them, match them to purchase orders and pass them to the accountant without anyone retyping them. Invoices from foreign suppliers usually arrive as PDFs by email: AI reads the supplier, the amounts and the dates, and anything it is unsure about goes on a list for a person to check. If your company has only a Romanian VAT number or a branch here, our guide to <Link href="/en/blog/ro-e-factura-foreign-companies">RO e-Factura for foreign companies</Link> explains which rules apply to you.
         </p>
         <p>
           The result is easy to see: how many invoices were typed by hand last month, and how many this month.
