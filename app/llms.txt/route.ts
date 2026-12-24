@@ -63,6 +63,7 @@ const AFTER = `## Blog
 - [AI agents for small businesses](https://turbosnail.ro/en/blog/ai-agents-small-business): what an AI agent is compared with a chatbot or an automation, which tasks work today, what does not yet, the risks and how to test one safely.
 - [ChatGPT, company data and the GDPR](https://turbosnail.ro/en/blog/chatgpt-company-data-gdpr): which data EU employees can put into an AI assistant, personal accounts versus business plans, the processor contract, transfers outside the EU and a one-page team policy.
 - [How to choose an AI consultant](https://turbosnail.ro/en/blog/how-to-choose-an-ai-consultant): what an AI consultant does, the four deliverables to expect (process inventory, prioritisation, plan, pilot), questions to ask before signing, red flags, how to measure the result and what stays with your team.
+- [RO e-Factura for foreign companies](https://turbosnail.ro/en/blog/ro-e-factura-foreign-companies): who is in scope (Romanian subsidiary, fixed establishment or VAT registration only), how an invoice moves through RO e-Factura (XML, SPV, upload index, download), the 1 January 2026 changes (invoices to non-established VAT-registered buyers, 5 working days) and how to automate download, matching and exceptions, based on ANAF, Ministry of Finance and European Commission sources.
 
 ## Contact
 

@@ -107,6 +107,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     },
     {
+      url: 'https://turbosnail.ro/en/blog/ro-e-factura-foreign-companies',
+      lastModified: '2026-12-24',
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    {
       url: 'https://turbosnail.ro/en/blog/how-to-choose-an-ai-consultant',
       lastModified: '2026-12-23',
       changeFrequency: 'monthly',
