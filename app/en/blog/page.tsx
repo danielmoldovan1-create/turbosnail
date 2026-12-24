@@ -24,6 +24,13 @@ export const metadata: Metadata = {
 // Newest first. Each entry is a folder in app/en/blog/.
 const ARTICLES = [
   {
+    slug: "ro-e-factura-foreign-companies",
+    title: "RO e-Factura for foreign companies: what changes and how to automate invoice handling",
+    date: "24 December 2026",
+    excerpt: "Who is in scope (subsidiary, fixed establishment or VAT number only), how an invoice moves through ANAF's system, what changed on 1 January 2026 and how to automate the download, matching and exceptions.",
+    tag: "e-Invoicing",
+  },
+  {
     slug: "how-to-choose-an-ai-consultant",
     title: "How to choose an AI consultant: what the work includes and what to ask",
     date: "23 December 2026",
