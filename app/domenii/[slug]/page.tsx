@@ -4,6 +4,7 @@ import Breadcrumb from "../../components/Breadcrumb";
 import { DOMAINS } from "../data";
 import { SECTORS } from "../../en/sectors/data";
 import Link from "next/link";
+import ContactForm from "../../components/ContactForm";
 
 const STEP_TITLES = ["Audit gratuit", "Plan clar", "Implementare", "Rezultate măsurabile"];
 
@@ -273,8 +274,10 @@ export default async function DomainPage({ params }: { params: Promise<{ slug: s
         <p>
           Preluăm un număr limitat de firme în fiecare lună. Înscrie-te pe lista de așteptare pentru auditul gratuit de 30 de minute și îți scriem în cel mult 2 zile lucrătoare. Dacă vrei întâi un reper rapid, testul de vizibilitate îți dă un scor și recomandări în 2 minute.
         </p>
+        <div style={{ maxWidth: 520, margin: "28px auto 0" }}>
+          <ContactForm formular="Listă de așteptare" serviciu={domain.name} />
+        </div>
         <div className="ctas">
-          <Link href="/#contact" className="btn-p">Înscrie-te pe lista de așteptare →</Link>
           <a href="/test-vizibilitate" className="btn-s">Fă testul de vizibilitate</a>
         </div>
       </section>
